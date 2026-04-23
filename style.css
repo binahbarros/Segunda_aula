@@ -1,0 +1,20 @@
+/*reset base*/
+*{
+    box-sizing: border-box;/*ele serve para ativar o modelo de caixa dentro do meu site. assim como o */
+    margin: 0%;
+    padding: 0%;
+    height: 100px;
+    
+}
+div {
+    background-color: chocolate;/*mudar a cor de fundo*/
+    width: 300px;/*meche na largura, e pixel*/ 
+    height: 200px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    border-radius: 10px; 
+    border: solid 30px rgb(246, 246, 136);
+    padding: 50px;
+    text-align: center;
+
+}
